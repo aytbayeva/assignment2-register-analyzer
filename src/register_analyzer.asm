@@ -32,7 +32,6 @@ section .bss
 section .text
 
 main:
-    mov rbp, rsp; for correct debugging
     push rbx
 
     ; 1. Register Assignment
