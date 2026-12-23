@@ -84,10 +84,10 @@ main:
 
     ; 7. Displacement Addressing
     ; numbers[1] = 20
-    mov [second_result], rax
-
-
+    
     mov rax, [rbx + 8]
+    mov [second_result], rax
+    
     ; numbers[4] = 50
 
     mov rcx, 4
